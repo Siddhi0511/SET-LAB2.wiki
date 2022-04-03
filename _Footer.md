@@ -1,1 +1,1 @@
-This si footer.
+This is footer.
